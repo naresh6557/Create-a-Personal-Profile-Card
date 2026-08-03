@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Profile Card</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="profile-card">
+
+        <!-- Profile Image -->
+        <div class="profile-image">
+            <img src="https://i.pravatar.cc/300?img=12" alt="Profile Image">
+        </div>
+
+        <!-- Name -->
+        <h1>R Naresh kumar</h1>
+
+        <h3>Student | Web Developer</h3>
+
+        <!-- Introduction -->
+        <p class="intro">
+            Hello! I am a passionate student and aspiring web developer.
+            I enjoy learning new technologies and creating beautiful
+            and user-friendly websites.
+        </p>
+
+        <!-- Hobbies -->
+        <h2>My Hobbies</h2>
+
+        <ul class="hobbies">
+            <li>📚 Reading</li>
+            <li>🎵 Music</li>
+            <li>💻 Coding</li>
+        </ul>
+
+        <!-- Social Media -->
+        <div class="social-links">
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="LinkedIn">💼</a>
+            <a href="#" title="GitHub">🐙</a>
+        </div>
+
+        <!-- Contact Button -->
+        <button class="contact-btn" onclick="contactMe()">
+            Contact Me
+        </button>
+
+    </div>
+
+    <script>
+        function contactMe() {
+            alert("Thank you for contacting me!");
+        }
+    </script>
+
+</body>
+</html>
